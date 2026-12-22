@@ -29,14 +29,17 @@ The source code is private; all three sites are live.
 
 Designed and built independently.
 
-- **[Kata](https://kata-day.vercel.app)** ([code](https://github.com/ron808/kata)): a journal with an AI companion that tracks goals and habits and writes a weekly letter. Next.js, TypeScript, MongoDB, Groq.
+- **[Kata](https://kata-day.vercel.app)** ([code](https://github.com/ron808/kata)): a journal with an AI agent that tracks goals and habits through tool calling and writes a weekly letter. Next.js, TypeScript, MongoDB, Groq.
 - **[Qrio](https://qrio-quiz.vercel.app)** ([code](https://github.com/ron808/qrioFrontend)): real-time quiz rooms with AI-generated questions and server-side scoring. Next.js, Express, WebSockets.
 - **[Manabi](https://manabi-jp.vercel.app)** ([code](https://github.com/ron808/Manabi)): JLPT practice papers from N5 to N1, with a second model verifying multiple-choice questions and spaced repetition for review. Next.js, TypeScript, MongoDB.
 - **[Psych.site](https://psych-me.vercel.app)** ([code](https://github.com/ron808/psych-next)): five personality tests that run entirely in the browser, with each result drawn as an ink blot. Next.js, TypeScript, WebGL.
 
 #### Tools
 
-TypeScript, JavaScript, Python · React, Next.js, Tailwind CSS · Node.js, Express, FastAPI · MongoDB, PostgreSQL · Docker, nginx, Cloudflare, GitHub Actions
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
+- **AI:** AI agents and harnesses, tool calling, MCP, structured outputs, Claude Agent SDK, Gemini
+- **Backend:** Python, FastAPI, Node.js, Express, PostgreSQL, MongoDB
+- **Infrastructure:** Docker, nginx, Cloudflare, GitHub Actions
 
 #### Writing
 
