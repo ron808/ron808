@@ -8,7 +8,7 @@ Full-stack engineer in Tokyo. I'm the Tech Lead and first engineer at [AKIYA2.0]
 
 This code is private, but all three sites are live.
 
-**[AKIYA2.0](https://www.akiya2.com)**, Tech Lead, 2023 to now
+**[AKIYA2.0](https://www.akiya2.com)**, first engineer since 2023, Tech Lead since 2024
 
 - Rebuilt the site from Webflow as a server-rendered React app. Google impressions went from about 100 a month to over 100,000, and the company gets 100 to 120 enquiries a month.
 - Built the scrapers that turn PDFs and web pages from 1,800+ town and city websites into English listings, with Python and Gemini.
